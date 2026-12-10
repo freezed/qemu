@@ -5450,7 +5450,7 @@ static int img_dd(const img_cmd_t *ccmd, int argc, char **argv)
         { "help", no_argument, 0, 'h'},
         { "format", required_argument, 0, 'f'},
         { "image-opts", no_argument, 0, OPTION_IMAGE_OPTS},
-        { "output-format", required_argument, 0, 'O'},
+        { "target-format", required_argument, 0, 'O'},
         { "force-share", no_argument, 0, 'U'},
         { "object", required_argument, 0, OPTION_OBJECT},
         { 0, 0, 0, 0 }
@@ -5470,7 +5470,7 @@ static int img_dd(const img_cmd_t *ccmd, int argc, char **argv)
 "  --image-opts\n"
 "     treat INPUT as an option string (key=value,..), not a file name\n"
 "     (incompatible with -f|--format)\n"
-"  -O, --output-format OUTPUT_FMT\n"
+"  -O, --target-format OUTPUT_FMT\n"
 "     format of the OUTPUT (default: raw)\n"
 "  -U, --force-share\n"
 "     open images in shared mode for concurrent access\n"
